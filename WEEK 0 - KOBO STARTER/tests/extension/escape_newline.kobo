@@ -1,0 +1,13 @@
+print "line1\nline2";
+// expect: line1
+// expect: line2
+
+var msg = "first\nsecond\nthird";
+print msg;
+// expect: first
+// expect: second
+// expect: third
+
+print "a" + "\n" + "b";
+// expect: a
+// expect: b

@@ -1,0 +1,9 @@
+print "col1\tcol2";
+// expect: col1	col2
+
+var row = "a\tb\tc";
+print row;
+// expect: a	b	c
+
+print "\tindented";
+// expect: 	indented

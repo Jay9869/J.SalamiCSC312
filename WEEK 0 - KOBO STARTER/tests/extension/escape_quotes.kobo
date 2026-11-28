@@ -1,0 +1,9 @@
+print "she said \"hello\"";
+// expect: she said "hello"
+
+var quoted = "\"kobo\"";
+print quoted;
+// expect: "kobo"
+
+print "\"\"";
+// expect: ""

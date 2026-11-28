@@ -1,0 +1,14 @@
+print "C:\\Users\\kobo";
+// expect: C:\Users\kobo
+
+print "\\n";
+// expect: \n
+
+print "a\\\"b";
+// expect: a\"b
+
+fun greet(who) {
+  return "hi\t\"" + who + "\"\\";
+}
+print greet("world");
+// expect: hi	"world"\
